@@ -1,6 +1,12 @@
-node_modules
-dist
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.env
+dsautomate.db
+.config/
+dsautomate-src.zip
+ebay_template.csv
+ebay_user_tokens.json
+dist/
 .DS_Store
-server/public
-vite.config.ts.*
-*.tar.gz
