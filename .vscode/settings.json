@@ -1,0 +1,12 @@
+{
+  "taskButtons.tasks": [
+    {
+      "label": "▶ Start",
+      "task": "Start DSAutomate"
+    },
+    {
+      "label": "⏹ Stop",
+      "task": "Stop DSAutomate"
+    }
+  ]
+}
