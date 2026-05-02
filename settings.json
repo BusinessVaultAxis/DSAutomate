@@ -1,0 +1,8 @@
+{
+  "margin_under_200": 0.35,
+  "margin_over_200": 0.3,
+  "ebay_fee_pct": 0.136,
+  "default_promoted_rate": 0.08,
+  "monitor_interval_hours": 24.0,
+  "monitoring_enabled": true
+}

@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /home/runner/workspace/*.txt /home/runner/workspace/*.cfg /home/runner/workspace/*.toml /home/runner/workspace/Makefile)",
+      "Bash(python3:*)",
+      "Bash(curl -s http://localhost:5001/api/products)",
+      "Bash(curl -s http://localhost:5001/api/ebay/status)",
+      "Bash(kill %1)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(pip install:*)",
+      "Bash(timeout 60 npx tsc --noEmit)",
+      "Bash(npx tsc:*)",
+      "Bash(pkill -f \"python.*app.py\")",
+      "Bash(pkill -f \"flask\")",
+      "Bash(netstat -tlnp)",
+      "Bash(curl -s http://127.0.0.1:5001/api/products)",
+      "Bash(curl -sv http://127.0.0.1:5001/)",
+      "Bash(curl -sv http://127.0.0.1:5000/api/products)",
+      "Bash(curl -s -X POST http://127.0.0.1:5001/api/analyze -H 'Content-Type: application/json' -d '{\"urls\": [\"https://www.walmart.com/ip/JeenMata-Classic-1-Carat-Princess-Cut-Moissanite-Vintage-Beaded-Three-Stone-Victorian-Engagement-Ring-in-18K-White-Gold-over-Silver/678594036\"]}')",
+      "Bash(curl -s -X POST http://127.0.0.1:5001/api/analyze -H 'Content-Type: application/json' -d '{\"urls\": [\"https://www.amazon.com/Moissanite-Halo-Earrings-Studs-Hypoallergenic/dp/B0FR2ZNMBB/\"]}')",
+      "Bash(curl -sv \"http://127.0.0.1:5001/api/image/proxy?url=https%3A%2F%2Fi5.walmartimages.com%2Fseo%2FJeenMata-Classic-1-Carat-Princess-Cut-Moissanite-Vintage-Beaded-Three-Stone-Victorian-Engagement-Ring-in-18K-White-Gold-over-Silver_ea6851cf-fd14-4e58-89b2-1b1d3554635a.294ba7fa84ec0976bbaed89661a4e5ed.jpeg\")",
+      "Bash(pkill -f \"python3 app.py\")",
+      "Bash(curl -s \"http://127.0.0.1:5001/api/image/proxy?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FS%2Faplus-media-library-service-media%2F7ff1d083-7778-48fb-82f9-a5b8fc758f24.__CR0%2C0%2C1464%2C600_PT0_SX1464_V1___.jpg\" -o /tmp/test_amazon.jpg -w \"%{http_code} %{content_type}\")",
+      "Read(//tmp/**)",
+      "Bash(curl -s \"http://127.0.0.1:5001/api/image/proxy?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81WFLYA9LeL._AC_SL1500_.jpg\" -o /tmp/test3.jpg -w \"%{http_code} %{content_type}\")",
+      "Bash(curl -s http://127.0.0.1:5001/api/ebay/listings)",
+      "Bash(kill 5646)"
+    ]
+  }
+}
